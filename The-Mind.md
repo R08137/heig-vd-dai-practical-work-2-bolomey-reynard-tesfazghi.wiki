@@ -77,3 +77,6 @@ _**(Optional/if time permits)**_
 4. Round Progression
 
 * After a win, the next round begins with increased hand size.
+
+## Sources
+https://www.meeplemountain.com/reviews/the-mind/
