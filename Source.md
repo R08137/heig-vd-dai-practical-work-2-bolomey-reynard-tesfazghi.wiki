@@ -21,7 +21,7 @@
 * [DevTut File I/O](https://devtut.github.io/java/file-i-o.html#migrating-from-java-io-file-to-java-7-nio-java-nio-file-path)
 
 ## Maven
-[heig-vd dai maven](https://github.com/heig-vd-dai-course/heig-vd-dai-course/blob/main/01.04-java-intellij-idea-and-maven/01-course-material/README.md#maven)
+* [heig-vd dai maven](https://github.com/heig-vd-dai-course/heig-vd-dai-course/blob/main/01.04-java-intellij-idea-and-maven/01-course-material/README.md#maven)
 
 ## DOCKER & DOCKER-COMPOSE
 * [heig-vd dai docker](https://github.com/heig-vd-dai-course/heig-vd-dai-course/blob/main/04.01-docker-and-docker-compose/01-course-material/README.md#docker)
