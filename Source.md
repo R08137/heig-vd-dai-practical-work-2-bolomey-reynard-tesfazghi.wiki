@@ -26,3 +26,5 @@
 ## DOCKER & DOCKER-COMPOSE
 * [heig-vd dai docker](https://github.com/heig-vd-dai-course/heig-vd-dai-course/blob/main/04.01-docker-and-docker-compose/01-course-material/README.md#docker)
 * [heig-vd dai docker-compose](https://github.com/heig-vd-dai-course/heig-vd-dai-course/blob/main/04.01-docker-and-docker-compose/01-course-material/README.md#docker-compose)
+* [Working with the Container registry](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry)
+* [How to Push and Pull Docker Images to and from GitHub](https://www.youtube.com/watch?v=jjVDyt8-8ig)
